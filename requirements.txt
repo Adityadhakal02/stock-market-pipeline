@@ -1,0 +1,9 @@
+boto3==1.44.12
+duckdb==2.0.1
+google-genai==3.6.1
+kafka-python==3.0.13
+pandas==3.1.1
+pyarrow==26.0.1
+python-dotenv==1.2.4
+streamlit==1.68.0
+websocket-client==1.9.2
